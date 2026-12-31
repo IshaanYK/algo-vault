@@ -1,12 +1,12 @@
 {
   "benchmarks": {
-    "sorting_1000_items_ms": 2.5654,
-    "graph_shortest_path_ms": 0.2453,
+    "sorting_1000_items_ms": 2.5672,
+    "graph_shortest_path_ms": 0.2436,
     "tree_range_query_ms": 0.041
   },
   "status": "passing",
   "last_audit_score": 98.6,
-  "last_evaluated": "2026-12-31T11:54:11Z",
-  "evaluation_cycle": 7397,
-  "telemetry_signature": "d85b8d59a652"
+  "last_evaluated": "2026-12-31T11:53:11Z",
+  "evaluation_cycle": 7398,
+  "telemetry_signature": "d1d756d3086e"
 }
